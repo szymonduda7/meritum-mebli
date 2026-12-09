@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usługi | Meritum Mebli, meble na wymiar</title>
+<meta name="description" content="Kuchnie na wymiar, szafy wnękowe, garderoby, zabudowy przedpokoju i meble łazienkowe. Meritum Mebli, Wrocław i okolice.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.js"></script>
+<link rel="stylesheet" href="styles.css">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper: '#ffffff',
+          soft: '#f8f5f1',
+          card: '#ffffff',
+          ink: '#241a13',
+          'ink-raised': '#33261c',
+          'ink-soft': '#5e5249',
+          brand: '#7a5236',
+          'brand-dark': '#5c3b25',
+          'brand-light': '#c9b096',
+        },
+        fontFamily: {
+          sans: ['"Instrument Sans"', 'sans-serif'],
+          display: ['"Familjen Grotesk"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+</head>
+<body class="bg-paper text-ink">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="index.html" class="brand-name focus-ring rounded-md shrink-0">Meritum <span>Mebli</span></a>
+    <nav class="hidden md:flex items-center gap-8 text-[0.98rem]" aria-label="Główna nawigacja">
+      <a href="uslugi.html" class="nav-link focus-ring" aria-current="page">Usługi</a>
+      <a href="galeria.html" class="nav-link focus-ring">Galeria</a>
+      <a href="index.html#opinie" class="nav-link focus-ring">Opinie</a>
+      <a href="index.html#kontakt" class="nav-link focus-ring">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:601199002" class="btn btn-brand px-4 sm:px-5 py-2.5 text-sm">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span class="hidden sm:inline">601 199 002</span><span class="sm:hidden">Zadzwoń</span>
+      </a>
+      <button id="menu-toggle" class="md:hidden btn btn-outline w-11 h-11 !p-0" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu md:hidden absolute left-0 right-0 top-full bg-card border-b border-black/10 px-5 py-4" aria-label="Menu mobilne">
+    <ul class="flex flex-col text-lg font-semibold">
+      <li><a href="uslugi.html" class="block py-3 border-b border-black/5">Usługi</a></li>
+      <li><a href="galeria.html" class="block py-3 border-b border-black/5">Galeria</a></li>
+      <li><a href="index.html#opinie" class="block py-3 border-b border-black/5">Opinie</a></li>
+      <li><a href="index.html#kontakt" class="block py-3">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ============ INTRO ============ -->
+<section class="relative overflow-hidden pt-28 md:pt-36 pb-12 md:pb-16 px-5 md:px-8">
+  <div class="relative max-w-7xl mx-auto">
+    <a href="index.html" class="text-link text-sm"><i data-lucide="arrow-left" class="w-4 h-4"></i> Strona główna</a>
+    <h1 class="heading-xl mt-6 max-w-4xl">Meble na wymiar do <span class="mark">całego</span> domu</h1>
+    <p class="lead mt-7 max-w-2xl">Każdy mebel robimy pod konkretne pomieszczenie: od pomiaru, przez dobór płyt, frontów i&nbsp;okuć, po montaż na miejscu. Możesz przyjść z&nbsp;gotowym projektem albo z&nbsp;samym pomysłem.</p>
+    <nav class="mt-9 flex flex-wrap gap-2" aria-label="Spis usług">
+      <a href="#kuchnie" class="btn btn-outline px-4 py-2 text-sm">Kuchnie</a>
+      <a href="#szafy" class="btn btn-outline px-4 py-2 text-sm">Szafy wnękowe</a>
+      <a href="#garderoby" class="btn btn-outline px-4 py-2 text-sm">Garderoby</a>
+      <a href="#przedpokoje" class="btn btn-outline px-4 py-2 text-sm">Przedpokoje</a>
+      <a href="#lazienki" class="btn btn-outline px-4 py-2 text-sm">Łazienki</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ KARTY USŁUG ============ -->
+<section class="pb-20 md:pb-28 px-5 md:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col gap-5 md:gap-6">
+
+    <article id="kuchnie" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#ece5dc]">
+        <img src="images/14.webp" alt="Kuchnia z czarną zabudową wysoką, wyspą z hokerami i blatem pod oknem" class="w-full h-full object-cover lg:absolute lg:inset-0" loading="lazy" width="1200" height="1600">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="cooking-pot" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Kuchnie na wymiar</h2>
+        <p class="mt-4 text-ink-soft text-lg">Najczęściej robimy kuchnie: nowoczesne w&nbsp;czerni i&nbsp;dębie, jasne bez uchwytów i&nbsp;klasyczne z&nbsp;frontami ramiakowymi. Układ dobieramy do pomieszczenia i&nbsp;tego, jak gotujesz.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Kuchnie w&nbsp;literę L, U i&nbsp;jednorzędowe</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Wyspy, półwyspy i&nbsp;barki</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Zabudowa lodówki i&nbsp;piekarnika w&nbsp;słupkach</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Kuchnie na poddaszu i&nbsp;pod schodami</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Fronty gładkie i&nbsp;ramiakowe</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Podświetlenie LED nad blatem</li>
+        </ul>
+        <blockquote class="mt-7 border-l-4 border-brand pl-4 text-ink-soft italic">„Rzetelne doradztwo i&nbsp;wykonanie. Jestem bardzo zadowolona.” <span class="not-italic font-semibold text-ink">Ewa Z.</span></blockquote>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz kuchnie w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="szafy" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#ece5dc] lg:order-2">
+        <img src="images/2.webp" alt="Biała szafa wnękowa bez uchwytów z obudową w dekorze dębu" class="w-full h-full object-cover lg:absolute lg:inset-0" loading="lazy" width="1200" height="1600">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="door-closed" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Szafy wnękowe</h2>
+        <p class="mt-4 text-ink-soft text-lg">Szafy od podłogi do sufitu, które wypełniają wnękę bez szczelin. Gładkie fronty zlewają się ze ścianą, a&nbsp;obudowa w&nbsp;dekorze drewna może zamknąć całą zabudowę.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Zabudowa od podłogi do sufitu</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Fronty bez uchwytów</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Obudowy wnęk w&nbsp;dekorze dębu</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Wnętrze rozplanowane pod Ciebie</li>
+        </ul>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz szafy w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="garderoby" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#ece5dc]">
+        <img src="images/17.webp" alt="Garderoba z otwartymi regałami i drążkami w dekorze dębu" class="w-full h-full object-cover lg:absolute lg:inset-0" loading="lazy" width="1200" height="1600">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="shirt" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Garderoby</h2>
+        <p class="mt-4 text-ink-soft text-lg">Osobne pomieszczenie albo wąski korytarz zamieniamy w&nbsp;garderobę z&nbsp;otwartymi regałami. Liczbę półek, drążków i&nbsp;szuflad ustalamy na podstawie tego, co chcesz w&nbsp;niej trzymać.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Regały otwarte od podłogi do sufitu</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Drążki na długie i&nbsp;krótkie ubrania</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Szuflady i&nbsp;półki na buty</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Garderoby w&nbsp;wąskich pomieszczeniach</li>
+        </ul>
+      </div>
+    </article>
+
+    <article id="przedpokoje" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#ece5dc] lg:order-2">
+        <img src="images/7.webp" alt="Zabudowa przedpokoju z lamelami, wnęką z lustrem i siedziskiem z półkami na buty" class="w-full h-full object-cover lg:absolute lg:inset-0" loading="lazy" width="1200" height="1600">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="armchair" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Zabudowy przedpokoju</h2>
+        <p class="mt-4 text-ink-soft text-lg">Przedpokój to pierwsze, co widzą goście. Łączymy ściany z&nbsp;lameli, lustra i&nbsp;siedziska z&nbsp;półkami na buty z&nbsp;szafą na kurtki, tak żeby wszystko miało swoje miejsce.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Ściany i&nbsp;panele z&nbsp;lameli</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Lustra wpuszczone w&nbsp;zabudowę</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Siedziska z&nbsp;półkami na buty</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Szafy na odzież wierzchnią</li>
+        </ul>
+      </div>
+    </article>
+
+    <article id="lazienki" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="relative aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#ece5dc]">
+        <img src="images/5.webp" alt="Szafka łazienkowa w dekorze dębu pod dwie umywalki nablatowe z okrągłymi lustrami" class="w-full h-full object-cover lg:absolute lg:inset-0" loading="lazy" width="1200" height="1600" style="object-position:50% 65%">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="bath" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Meble łazienkowe</h2>
+        <p class="mt-4 text-ink-soft text-lg">Szafki pod umywalki dopasowane do szerokości łazienki, z&nbsp;szufladami na kosmetyki i&nbsp;otwartymi półkami na ręczniki. Dekor drewna może powtórzyć się na panelu ściennym.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Szafki pod jedną lub dwie umywalki</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Szuflady i&nbsp;otwarte półki</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Panele ścienne w&nbsp;tym samym dekorze</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand shrink-0 mt-0.5"></i>Płyty odporne na wilgoć</li>
+        </ul>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz łazienki w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section id="wycena" class="relative bg-ink text-white on-dark overflow-hidden">
+  <div class="wood-strip" aria-hidden="true"></div>
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-24 grid lg:grid-cols-[1.2fr_1fr] gap-10 items-center">
+    <div class="reveal">
+      <h2 class="heading-lg">Nie widzisz swojego mebla? <span class="text-brand-light">Zapytaj.</span></h2>
+      <p class="lead mt-5 max-w-2xl">Regał, biurko, obudowa schodów albo nietypowa wnęka. Zadzwoń albo wyślij zdjęcie pomieszczenia na maila, a&nbsp;powiemy, co da się zrobić.</p>
+    </div>
+    <div class="flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end reveal">
+      <a href="tel:601199002" class="btn btn-brand px-7 py-4 text-base"><i data-lucide="phone" class="w-5 h-5"></i> 601 199 002</a>
+      <a href="tel:608376896" class="btn btn-outline px-7 py-4 text-base"><i data-lucide="phone" class="w-5 h-5"></i> 608 376 896</a>
+      <a href="mailto:m.stoch@o2.pl" class="text-link mt-1"><i data-lucide="mail" class="w-4 h-4"></i> m.stoch@o2.pl</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink text-[#c9bcb0] on-dark">
+  <div class="wood-strip" aria-hidden="true"></div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-12 grid md:grid-cols-3 gap-8 text-[0.95rem]">
+    <div>
+      <p class="brand-name text-white">Meritum <span class="!text-brand-light">Mebli</span></p>
+      <p class="mt-4">Kuchnie, szafy, garderoby i&nbsp;zabudowy na wymiar. Wrocław i&nbsp;okolice.</p>
+    </div>
+    <div>
+      <p class="text-white font-semibold">Kontakt</p>
+      <p class="mt-2">
+        <a href="tel:601199002" class="hover:text-brand-light transition-colors">601 199 002</a>, <a href="tel:608376896" class="hover:text-brand-light transition-colors">608 376 896</a><br>
+        <a href="mailto:m.stoch@o2.pl" class="hover:text-brand-light transition-colors">m.stoch@o2.pl</a><br>
+        ul. Polna 4a, 51-180 Krzyżanowice<br>Pn–Pt 8:00–20:00
+      </p>
+    </div>
+    <div>
+      <p class="text-white font-semibold">Strona</p>
+      <p class="mt-2 flex flex-col gap-1">
+        <a href="uslugi.html" class="hover:text-brand-light transition-colors w-fit">Usługi</a>
+        <a href="galeria.html" class="hover:text-brand-light transition-colors w-fit">Galeria</a>
+        <a href="index.html#opinie" class="hover:text-brand-light transition-colors w-fit">Opinie</a>
+        <a href="index.html#kontakt" class="hover:text-brand-light transition-colors w-fit">Kontakt</a>
+      </p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <p class="max-w-7xl mx-auto px-5 md:px-8 py-5 text-sm">© <span id="year">2026</span> Meritum Mebli</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
